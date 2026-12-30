@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Next Day Off: Shift Calendar</title>
+<meta name="description" content="A shift calendar for hitch, rotation and shift work. Set your rotation once and see your next day off, any date, and the whole year.">
+<link rel="icon" href="icon.png">
+<style>
+:root { color-scheme: dark; --bg:#14171A; --card:#1D2126; --ink:#F4F2EC; --muted:#B5B8B0; --line:#30353B; --accent:#D6F200; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin:0; background:var(--bg); color:var(--ink); font: 18px/1.6 ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; overflow-wrap: break-word; }
+.wrap { max-width: 44rem; margin: 0 auto; padding: 0 20px 64px; }
+header { padding: 40px 0 8px; }
+header a.home { color: var(--ink); text-decoration: none; font-weight: 800; font-size: 1.25rem; display:inline-flex; align-items:center; gap:12px; }
+header img { width:48px; height:48px; border-radius: 11px; }
+nav { margin-top: 14px; display:flex; gap: 20px; flex-wrap: wrap; }
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 32px 0 12px; font-weight: 800; }
+h2 { font-size: 1.25rem; margin: 36px 0 8px; }
+p, li { color: var(--ink); }
+.muted { color: var(--muted); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 20px; margin: 20px 0; }
+.shots { display:grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 24px 0; }
+.shots img { width:100%; height:auto; border-radius: 14px; border: 1px solid var(--line); display:block; }
+footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="home" href="./"><img src="icon.png" alt="" width="48" height="48">Next Day Off</a>
+<nav aria-label="Pages"><a href="./">About</a><a href="support.html">Help and support</a><a href="privacy.html">Privacy policy</a></nav>
+</header>
+<main>
+
+<h1>Know your next day off</h1>
+<p>Next Day Off is a shift calendar for iPhone and iPad, made for people who work hitches, rotations and shift patterns. Set your rotation once. The app counts down to your next day off, answers "working or off?" for any date, and shows the whole year.</p>
+<div class="shots">
+<img src="shot-1.png" alt="The Today screen with a large countdown to the next day off and a two-week strip of working days and days off." width="660" height="1434">
+<img src="shot-2.png" alt="The Ask screen showing that a chosen date is a day off, with the holidays of the year ahead listed below." width="660" height="1434">
+<img src="shot-3.png" alt="Next Day Off widgets: a countdown, two weeks at a glance and a month." width="660" height="1434">
+</div>
+<h2>What it does</h2>
+<ul>
+<li>Counts down to your next day off, or to the day you go back.</li>
+<li>Answers working or off for any date, and for every holiday in the year ahead.</li>
+<li>Shows widgets on the Home Screen and the Lock Screen.</li>
+<li>Starts from common rotations or one you build yourself, up to a year long.</li>
+<li>Marks vacation, overtime, trades and paydays.</li>
+<li>Shares a rotation with a crewmate or partner without an account.</li>
+</ul>
+<h2>What it does not do</h2>
+<p>There is no account, no subscription and no advertising, and nothing you enter leaves your device. See the <a href="privacy.html">privacy policy</a>.</p>
+<p class="muted">Next Day Off works your days out from the rotation you give it. Real schedules change, so check with your employer before you rely on a date.</p>
+
+</main>
+<footer>Next Day Off is made by Magma Studios. Last updated 30 December 2026.</footer>
+</div>
+</body>
+</html>
